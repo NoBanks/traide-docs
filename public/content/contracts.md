@@ -1,6 +1,6 @@
 # Contracts
 
-The deployed TRAIDE contracts per chain, as of 2026-05-19.
+The deployed TRAIDE contracts per chain, as of 2026-09-03.
 
 ## Base Sepolia (testnet, current v2)
 
@@ -22,18 +22,37 @@ v2 features over v1:
 
 ## Other testnet chains (v1 stress-test deployments)
 
-v1 contracts are deployed across an additional 20 chains as part of the deployment orchestrator stress test. See the [Readiness Matrix](https://traidedefi.com/readiness) on the main site for per-chain status, RPC stability, and the trigger for each chain's mainnet promotion.
+v1 contracts are deployed across the other 23 chains of the 25-chain surface as part of the deployment orchestrator stress test. See the [Readiness Matrix](https://traidedefi.com/readiness) on the main site for per-chain status, RPC stability, and the trigger for each chain's mainnet promotion.
 
 | Status | Chain | Notes |
 |---|---|---|
 | Flagship | Base Sepolia | v2 deployed |
 | Flagship | ACiD Testnet (1714) | v2 deploy queued, awaiting tunnel restore |
+| New | Robinhood Chain Testnet (46630) | full 11-contract CREATE2 fleet, deployed + Blockscout-verified 2026-09-03 |
 | Ready | Sepolia, Arbitrum Sepolia, Optimism Sepolia, Polygon Amoy | v1, follow Base mainnet by ~30 days |
 | Staged | BSC Testnet, Avalanche Fuji, Unichain Sepolia, Sonic, Monad, Berachain | v1, demand-signal gated |
-| Queued | 9 other chains | v1, partner-ask gated |
+| Queued | 10 other chains | v1, partner-ask gated |
 | Staged | Solana Devnet | separate program, separate audit pass |
 
 Detailed addresses for v1 deployments live in [tokenAddresses.ts on GitHub](https://github.com/NoBanks/TRAIDE/blob/main/traide-frontend/src/config/tokenAddresses.ts).
+
+## Robinhood Chain Testnet (46630), CREATE2 fleet
+
+Deployed 2026-09-03 through the canonical CREATE2 proxy with the V1 salt set. All 11 sources are verified on [explorer.testnet.chain.robinhood.com](https://explorer.testnet.chain.robinhood.com). Ten of the eleven addresses are identical on every CREATE2 fleet chain; the router differs because it takes the chain's WETH as a constructor argument.
+
+| Contract | Address |
+|---|---|
+| token | `0x341936d89E1182c52440351B7AA1070001CEeb99` |
+| amm | `0x4b6781AfC7e91D65acdD37a424D7A43f170f9120` |
+| staking | `0x61ebb11021aF722e5B88412e89C8943cC774A7Dd` |
+| factory | `0xC1b443bDD37128ceB15e9b6F2c4DD3284e92259f` |
+| router | `0x4709456D0ef485462c28Ec2235711d23a3f11417` |
+| governance | `0x0bA8977C22EB07d8CdFbC87D7bB5c988578e0D7F` |
+| timelock | `0x675eb11A7C49fE2d03a9B6eEE7aCeb6b50a03611` |
+| oracle | `0xDe730c24018C0bdb7d821B331Cdc6C444041199f` |
+| feeDistribution | `0xCCE43DEf5912e53ab17dA22C7805fe5698216dc3` |
+| multicall | `0x1B210947E967E69bB480053F0cD2b7E1bb2A4024` |
+| bridge | `0xe6F21B958592E3C4F35a1c5a654a4f626c13e3f7` |
 
 ## Mainnet (none yet)
 

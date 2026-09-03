@@ -4,7 +4,7 @@ Welcome to TRAIDE. This is the official documentation for the TRAIDE platform: t
 
 ## What TRAIDE is
 
-TRAIDE is the first DEX an autonomous AI agent can pay to use, on the x402 standard. The protocol stress-tested its deployment orchestrator across 22 chains (21 EVM testnets plus Solana devnet). Base mainnet ships first as the flagship hub. ACiD (NoBanks's OP Stack L2) ships second as the joint home flagship.
+TRAIDE is a multi-chain DEX building x402 settlement for autonomous AI agent payments. The protocol stress-tested its deployment orchestrator across 25 chains (24 EVM testnets plus Solana devnet), the newest being Robinhood Chain Testnet (added 2026-09-03 with the full 11-contract CREATE2 fleet, all sources verified on Blockscout). TRAIDE is in testnet. Base mainnet ships first as the flagship hub. ACiD (NoBanks's OP Stack L2) ships second as the joint home flagship.
 
 ## What TRAIDE is not (yet)
 
