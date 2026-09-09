@@ -8,9 +8,9 @@ No. As of 2026-05-19, TRAIDE is in the pre-mainnet testnet phase. Mainnet activa
 
 No third-party audit firm has been commissioned yet. Smart contracts are open-source on GitHub for public review, built on OpenZeppelin standard library imports. A third-party audit will be commissioned post-grant funding, before any mainnet deployment.
 
-## Why are 25 chains deployed if mainnet is not live?
+## Why are 26 chains deployed if mainnet is not live?
 
-The 25 chains (24 EVM testnets plus Solana devnet) are infrastructure stress-test, not adoption. The deployment orchestrator proves that TRAIDE can ship to multiple chains at scale. Mainnet rollout is phased starting with Base. See the [Readiness Matrix](https://traidedefi.com/readiness).
+The 26 chains (25 EVM testnets plus Solana devnet) are infrastructure stress-test, not adoption. The deployment orchestrator proves that TRAIDE can ship to multiple chains at scale. Mainnet rollout is phased starting with Base. See the [Readiness Matrix](https://traidedefi.com/readiness).
 
 ## What is the swap fee?
 

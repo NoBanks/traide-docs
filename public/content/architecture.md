@@ -10,7 +10,7 @@ All contracts are open-source on GitHub at [NoBanks/TRAIDE](https://github.com/N
 
 ## Layer 2: deployment surface
 
-The protocol has been stress-tested across 25 chains: 24 EVM testnets plus Solana devnet. Since August 2026 new chains ship via CREATE2 through a canonical proxy, so 10 of the 11 contracts land at identical addresses on every new chain (0G Galileo, GOAT Testnet3, Celo Sepolia, Robinhood Chain Testnet all match). This is infrastructure stress-test, not adoption. See [Contracts](#/contracts) for the per-chain deployment status.
+The protocol has been stress-tested across 26 chains: 25 EVM testnets plus Solana devnet. Since August 2026 new chains ship via CREATE2 through a canonical proxy, so 10 of the 11 contracts land at identical addresses on every new chain (0G Galileo, GOAT Testnet3, Celo Sepolia, Robinhood Chain Testnet, Arc Testnet all match). This is infrastructure stress-test, not adoption. See [Contracts](#/contracts) for the per-chain deployment status.
 
 Mainnet rollout is phased. Base ships first as the flagship hub because Base is the home of x402 and the agentic-economy thesis. ACiD ships second as the joint home flagship (OP Stack L2 owned by NoBanks).
 
@@ -32,7 +32,7 @@ React + Wagmi + ReOwn AppKit. Hosted at traidedefi.com. Components include the H
 
 ## Layer 6: continuity
 
-The [Acquisition Continuity Covenant](https://traidedefi.com/covenant) on the main site documents the third-party code escrow, the dead-mans-switch trigger, the successor election via the governance contract, and the 25-chain operations runbook. Bus-factor critique addressed mechanically.
+The [Acquisition Continuity Covenant](https://traidedefi.com/covenant) on the main site documents the third-party code escrow, the dead-mans-switch trigger, the successor election via the governance contract, and the 26-chain operations runbook. Bus-factor critique addressed mechanically.
 
 ## Honest security posture
 
